@@ -1,0 +1,33 @@
+Title: 
+Official Title: 
+Source: versions - Amendment H1
+Media Type: application/pdf
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+Hall of the House of Representatives
+95th General Assembly - Fiscal Session, 2026
+Amendment Form
+JBC 04/22/26 (2)
+______________________________________________________________________
+Subtitle of House Bill 1034
+AN ACT FOR THE OFFICE OF THE TREASURER OF STATE APPROPRIATION FOR THE
+2026-2027 FISCAL YEAR.
+______________________________________________________________________
+Amendment No. 1 to House Bill 1034
+Amend House Bill 1034 as originally introduced:
+Page 3, line 3, delete "$3,219,376" and insert "$3,540,166"
+AND
+Page 3, line 5, delete "1,065,903" and insert "1,104,032"
+AND
+Page 3, line 7, delete "1,404,455" and insert "1,554,455"
+AND
+Page 3, line 14, delete " 275,000" and insert " 425,000"
+AND
+Page 3, line 15, delete " $7,974,734" and insert " $8,633,653".
+*.JAR133*
+The Amendment was read ________________________________________________________________________________
+By: Joint Budget Committee
+JAR/JAR - 04-22-2026 11:42:13 _________________________
+JAR133 Chief Clerk

@@ -1,0 +1,27 @@
+Title: 
+Official Title: 
+Source: versions - Amendment S1
+Media Type: application/pdf
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+ARKANSAS SENATE
+95th General Assembly - Fiscal Session, 2026
+Amendment Form
+JBC 4/14/2026 (31)
+______________________________________________________________________
+Subtitle of Senate Bill 2
+AN ACT FOR THE DEPARTMENT OF FINANCE AND ADMINISTRATION - ASSESSMENT
+COORDINATION DIVISION APPROPRIATION FOR THE 2026-2027 FISCAL YEAR.
+______________________________________________________________________
+Amendment No. 1 to Senate Bill 2
+Amend Senate Bill 2 as originally introduced:
+Page 2, line 31, delete "872,240" and insert "972,240"
+AND
+Page 3, line 2, delete " $3,831,282" and insert " $3,931,282".
+*.JAP067*
+The Amendment was read the first time, rules suspended and read the second time and _______________________
+By: Joint Budget Committee
+JAP/JAP - 04-14-2026 01:29:06 _________________________
+JAP067 Secretary

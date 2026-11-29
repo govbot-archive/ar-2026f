@@ -1,0 +1,753 @@
+Title: 
+Official Title: 
+Source: versions - Act 153
+Media Type: application/pdf
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+Stricken language would be deleted from and underlined language would be added to present law.
+Act 153 of the Fiscal Session
+1 State of Arkansas
+A Bill
+2 95th General Assembly
+3 Fiscal Session, 2026 SENATE BILL 41
+4
+5 By: Joint Budget Committee
+6
+7
+For An Act To Be Entitled
+8
+9 AN ACT TO MAKE AN APPROPRIATION FOR PERSONAL SERVICES
+10 AND OPERATING EXPENSES FOR THE UNIVERSITY OF ARKANSAS
+11 - FAYETTEVILLE FOR THE FISCAL YEAR ENDING JUNE 30,
+12 2027; AND FOR OTHER PURPOSES.
+13
+14
+Subtitle
+15
+16 AN ACT FOR THE UNIVERSITY OF ARKANSAS -
+17 FAYETTEVILLE APPROPRIATION FOR THE 2026-
+18 2027 FISCAL YEAR.
+19
+20
+21 BE IT ENACTED BY THE GENERAL ASSEMBLY OF THE STATE OF ARKANSAS:
+22
+23 SECTION 1. REGULAR SALARIES - OPERATIONS. There is hereby established
+24 for the University of Arkansas for the 2026-2027 fiscal year, the following
+25 maximum number of regular employees.
+26
+27 Maximum Annual
+28 Maximum Salary Rate
+29 Item No. of Fiscal Year
+30 No. Title Employees 2026-2027
+31 TWELVE MONTH EDUCATIONAL AND GENERAL
+32 ADMINISTRATIVE POSITIONS
+33 (1) Dean of Business Administration 1 $552,827
+34 (2) Dean of Engineering 1 $479,117
+35 (3) Chancellor 1 $405,407
+36 (4) Assoc. Dean of Walton Coll. of Bus. 4 $390,997
+*HAR103*
+03/30/2026 10:48:10 AM HAR103
+
+SB41
+1 (5) Vice Chan. for Advancement/Dev. 1 $331,847
+2 (6) Assoc. Vice Chan. for Advancement 3 $312,532
+3 (7) Provost 1 $302,676
+4 (8) Assoc. Vice Chan. for Univ. Info. 1 $290,365
+5 (9) Assoc. Dean of Engineering 3 $281,518
+6 (10) Dean of Law 1 $271,328
+7 (11) Vice Chan. for Finance & Admin. 1 $271,328
+8 (12) Dean 8 $260,727
+9 (13) Vice Chancellor 2 $258,133
+10 (14) Associate Dean 13 $248,884
+11 (15) Sr. Asst. Dean of Business 1 $248,884
+12 (16) Vice Chan. for Govt. & Comm. Rel. 1 $245,732
+13 (17) Associate Vice Chancellor 6 $242,905
+14 (18) Vice Provost 6 $242,905
+15 (19) Dir. of Community Design Ctr. 1 $231,053
+16 (20) Director of Deferred Giving 1 $228,502
+17 (21) Assoc. Vice Provost for Research 2 $225,032
+18 (22) Asst. V-C for Advancement 2 $223,997
+19 (23) Dir. of Corp & Foundation Relations 1 $217,378
+20 (24) Dir. of Research & Sponsored Progs. 1 $214,798
+21 (25) Project/Program Administrator 534
+22 Executive Project/Program Director $213,928
+23 Exec. Project/Program Manager $186,892
+24 Sr. Project/Program Director $172,738
+25 Project/Program Director $140,094
+26 Project/Program Manager $126,956
+27 Executive Assistant $118,680
+28 Project/Program Specialist $109,536
+29 (26) IT Pool 194
+30 Network Engineer $207,404
+31 Information Systems Manager $133,122
+32 Computer Network Coordinator $132,901
+33 Technical Support Staff $126,956
+34 Coordinator, Academic Computing $125,461
+35 Coord., Administrative Computing $125,461
+36 Coordinator of Information Tech $123,806
+2 03/30/2026 10:48:10 AM HAR103
+
+SB41
+1 Website Developer/Programmer $123,806
+2 System Programmer/Web Developer $122,387
+3 Computer Systems Mgr. $112,475
+4 Database Administrator $110,019
+5 Systems Administrator $108,925
+6 Information Systems Security Spec. $106,894
+7 Institution Information Tech. Coord $104,736
+8 Assistant Database Administrator $100,790
+9 Computer Support Manager $100,708
+10 Information Systems Coordinator $100,708
+11 Senior Software Support Specialist $100,708
+12 Systems Specialist $100,708
+13 Information Technology Manager $99,493
+14 Network Support Specialist $96,834
+15 Senior Software Support Analyst $96,834
+16 Tech Support/Systems Admin. $95,330
+17 Tech Support/Applications Support $95,330
+18 Information Systems Business Mgr. $93,110
+19 Security Analyst $93,110
+20 Systems Analyst $93,110
+21 Information Technology Specialist $91,166
+22 Computer Support Coordinator $89,529
+23 Software Support Analyst $89,529
+24 Systems Applications Supervisor $89,529
+25 Computer Operations Coordinator $86,085
+26 Systems Coordination Analyst $86,085
+27 PC Support Specialist $84,480
+28 Computer Support Specialist $82,775
+29 Database Analyst $82,775
+30 Digital Broadcast Specialist $79,590
+31 Network Support Analyst $79,590
+32 Website Developer $79,590
+33 Information Systems Analyst $76,530
+34 Info Systems Security Analyst $76,530
+35 Computer Support Analyst $76,530
+36 Software Support Specialist $73,587
+3 03/30/2026 10:48:10 AM HAR103
+
+SB41
+1 Telecommunications Supervisor $73,587
+2 Media Specialist $72,215
+3 Computer Support Technician $70,756
+4 Help Desk Specialist $70,756
+5 Computer Operator $68,035
+6 Network Analyst $68,035
+7 Telecommunications Specialist $68,035
+8 Multimedia Specialist $64,199
+9 Information Technology Assistant $60,483
+10 Computer Lab Technician $58,156
+11 Multimedia Technician $52,766
+12 Audiovisual Laboratory Assistant $48,785
+13 (27) Director of Academic Computing 1 $204,333
+14 (28) Assoc. Vice Chan. for Finance 1 $193,613
+15 (29) Director of Outreach 2 $191,104
+16 (30) Major Gift Development Officer 31 $191,104
+17 (31) Assistant Vice Chancellor 4 $190,812
+18 (32) Assoc. Vice Chan. for Admin. 1 $190,081
+19 (33) Director of Institutional Research 1 $188,313
+20 (34) Assoc. Dir. of Univ. Info. Tech. 7 $187,181
+21 (35) Assistant to the Chancellor 1 $186,069
+22 (36) Assistant Dean 12 $183,012
+23 (37) Asst. Vice Provost for Research 2 $183,012
+24 (38) Associate Dir. of Development 1 $180,894
+25 (39) Director of Alumni Relations 1 $180,894
+26 (40) Director of Executive Education 1 $180,315
+27 (41) Assoc. Vice Chan. for Business 1 $179,480
+28 (42) Financial Systems Coord. 1 $179,480
+29 (43) Director of Research Accounting 1 $173,698
+30 (44) Director of Information Technology 7 $171,424
+31 (45) Controller 1 $168,833
+32 (46) Director of Financial Aid 1 $168,833
+33 (47) Director of Special Events 1 $168,833
+34 (48) Director of Engineering Systems 5 $165,256
+35 (49) Associate Vice Provost 2 $164,536
+36 (50) Registrar 1 $163,915
+4 03/30/2026 10:48:10 AM HAR103
+
+SB41
+1 (51) Director of Career Services 1 $161,671
+2 (52) Investment Manager 1 $161,671
+3 (53) Dir. of Financial & Mgt. Analysis 1 $160,227
+4 (54) Director of Affirmative Action 1 $159,772
+5 (55) Development/Advancement Admin 52
+6 Development/Advancement Director $159,690
+7 Development/Advancement Manager $126,955
+8 Development/Advancement Specialist $109,535
+9 (56) Asst. Dir. Res. Supp. & Spons Progs 1 $159,153
+10 (57) Assessment Director 1 $155,191
+11 (58) Business Manager 1 $153,394
+12 (59) Dir. Business and Economic Research 1 $152,946
+13 (60) Assoc. Controller 1 $149,817
+14 (61) Annual Fund Coordinator 1 $147,757
+15 (62) Budget Director 1 $147,757
+16 (63) Director of Distance Learning 1 $147,124
+17 (64) Director of University Police 1 $146,004
+18 (65) Architect 1 $143,690
+19 (66) Dir. of General Adult Education 1 $140,090
+20 (67) Assoc. Dir. Information Technology 4 $138,633
+21 (68) Assoc. Dir. of Executive Education 2 $134,133
+22 (69) Dir. of the Off. of Industry Engage 1 $134,133
+23 (70) Dir. of Credit Studies 1 $133,624
+24 (71) Director of Student Activities 1 $132,739
+25 (72) Master Scientific Research Tech. 16 $126,955
+26 (73) Director of University Relations 1 $125,706
+27 (74) Academic Counselor 77 $124,517
+28 (75) Asst. to the Provost 1 $123,257
+29 (76) Student Development Specialist 87 $119,579
+30 (77) Asst. Dir. of Affirm Action 2 $115,331
+31 (78) Coord. of Academic Space 1 $114,924
+32 (79) Assoc. Dir. of Enhanced Learn. Ctr. 1 $111,733
+33 (80) Associate Director of Admissions 1 $111,576
+34 (81) Associate Director of Financial Aid 1 $111,576
+35 (82) Police Captain 4 $110,565
+36 (83) Instructional Designer 23 $110,158
+5 03/30/2026 10:48:10 AM HAR103
+
+SB41
+1 (84) Coordinator of Grants Management 8 $110,019
+2 (85) Conference Coordinator 10 $107,731
+3 (86) Engineer Supervisor 1 $106,894
+4 (87) Scientific Research Technologist 18 $104,996
+5 (88) Assistant to the Dean 10 $99,821
+6 (89) Fiscal Support Pool 118
+7 Fiscal Support Manager $95,029
+8 Fiscal Support Supervisor $78,106
+9 Accountant II $75,103
+10 Accountant I $72,215
+11 Fiscal Support Analyst $69,437
+12 Fiscal Support Specialist $61,729
+13 Accounting Technician $57,071
+14 Fiscal Support Technician $52,766
+15 (90) Public Information Manager 1 $95,029
+16 (91) Public Safety Pool 55
+17 HE Public Safety Commander III $93,110
+18 Director Public Safety I $91,374
+19 HE Public Safety Commander II $89,529
+20 HE Public Safety Commander I $86,085
+21 HE Public Safety Supervisor $76,530
+22 Public Safety Officer $73,587
+23 Public Safety Officer II $68,035
+24 Security Officer Supervisor $64,199
+25 Public Safety/Security Officer $58,156
+26 HE Public Safety Dispatcher $48,785
+27 Parking Control Supv. $48,785
+28 Security Officer $48,785
+29 Parking Control Officer $46,909
+30 Watchman $40,098
+31 (92) Associate Registrar 6 $91,374
+32 (93) UAF Construction Coordinator 7 $91,374
+33 (94) Licensing Administrator 1 $90,285
+34 (95) Personnel Manager 3 $87,860
+35 (96) Procurement Manager 1 $87,860
+36 (97) Buyer Supervisor 1 $81,232
+6 03/30/2026 10:48:10 AM HAR103
+
+SB41
+1 (98) Development Specialist 10 $81,232
+2 (99) Payroll Services Coordinator 2 $81,232
+3 (100) Procurement Coordinator 5 $81,232
+4 (101) Editor 2 $78,106
+5 (102) Human Resources Analyst 10 $78,106
+6 (103) Maintenance Coordinator 3 $78,106
+7 (104) Research Project Analyst 5 $78,106
+8 (105) Staff Development Coordinator 1 $78,106
+9 (106) Skilled Trades Pool 142
+10 Skilled Trades Foreman $76,530
+11 Skilled Trades Supervisor $73,587
+12 Skilled Tradesman $70,756
+13 Skilled Trades Helper $53,769
+14 Apprentice Tradesman $47,801
+15 (107) Buyer 3 $72,215
+16 (108) Const./Maintenance Coordinator 1 $72,215
+17 (109) EEO/Grievance Officer 2 $72,215
+18 (110) HEI Program Coordinator 76 $72,215
+19 (111) Human Resources Recruiter 1 $72,215
+20 (112) Occupational Safety Coordinator 4 $72,215
+21 (113) Public Information Specialist 2 $72,215
+22 (114) Student Applications Specialist 8 $72,215
+23 (115) Administrative Support Pool 234
+24 Administrative Assistant $69,437
+25 Administrative Analyst $69,437
+26 Administrative Support Supervisor $64,199
+27 Administrative Specialist III $61,729
+28 Administration Support Specialist $61,729
+29 Administrative Specialist II $54,877
+30 Administrative Support Specialist $54,877
+31 Administrative Specialist I $48,785
+32 Extra Help Assistant $40,098
+33 (116) Assistant Registrar 2 $69,437
+34 (117) Benefits Analyst 1 $69,437
+35 (118) Fabrication Shop Manager 1 $69,437
+36 (119) Financial Aid Analyst 10 $69,437
+7 03/30/2026 10:48:10 AM HAR103
+
+SB41
+1 (120) Library Support Pool 43
+2 Library Supervisor $69,437
+3 Library Specialist $59,355
+4 Library Technician $54,877
+5 Library Support Assistant $50,737
+6 (121) Maintenance Supervisor 3 $69,437
+7 (122) Payroll Services Specialist 4 $69,437
+8 (123) Special Events Manager 4 $69,437
+9 (124) Student Accounts Officer 2 $69,437
+10 (125) Architectural Draftsman 1 $66,767
+11 (126) Warehouse Manager 1 $66,767
+12 (127) Financial Aid Specialist 2 $64,199
+13 (128) Human Resources Specialist 5 $64,199
+14 (129) Inventory Control Manager 3 $64,199
+15 (130) Landscape Supervisor 5 $64,199
+16 (131) Lodge Housekeeping Supervisor 1 $64,199
+17 (132) Logistics Manager 1 $64,199
+18 (133) Photographer 1 $64,199
+19 (134) Research Assistant 1 $61,729
+20 (135) Coordinator of Housekeeping 11 $59,355
+21 (136) Equipment Mechanic 2 $57,071
+22 (137) Landscape Specialist 3 $57,071
+23 (138) Payroll Officer 1 $57,071
+24 (139) Warehouse Specialist 1 $57,071
+25 (140) Admissions Analyst 5 $54,877
+26 (141) Heavy Equipment Operator 8 $54,877
+27 (142) Cashier 3 $52,766
+28 (143) Inventory Control Technician 8 $52,766
+29 (144) Mail Services Coordinator 1 $50,737
+30 (145) Registrar's Assistant 9 $50,737
+31 (146) Special Events Worker 1 $48,785
+32 (147) Institutional Services Supervisor 19 $45,105
+33 (148) Institutional Services Assistant 136 $43,370
+34 TWELVE MONTH EDUCATIONAL AND GENERAL
+35 ACADEMIC POSITIONS
+36 (149) Faculty 202
+8 03/30/2026 10:48:10 AM HAR103
+
+SB41
+1 Distinguished Professor $481,177
+2 University Professor $261,661
+3 Professor - Law $247,832
+4 Professor $241,688
+5 Associate Professor - Law $224,663
+6 Associate Professor $206,172
+7 Assistant Professor $195,073
+8 Instructor $139,030
+9 Master Teacher $131,048
+10 (150) Departmental Chairperson - WCOB 7 $402,726
+11 (151) Dept. Chairperson - Engineering 8 $383,294
+12 (152) Department Chairperson 33 $331,847
+13 (153) Library Faculty 47
+14 Librarian $166,333
+15 Associate Librarian $153,040
+16 Assistant Librarian $126,972
+17 (154) Research Associate 38 $164,641
+18 (155) Curator Faculty 1
+19 Curator $164,641
+20 Assoc. Curator $155,914
+21 Asst. Curator $126,972
+22 (156) Senior Graduate Assistant 145 $141,925
+23 (157) Post Doctoral Fellow 31 $130,080
+24 (158) Senior Research Assistant 40 $104,136
+25 (159) Teaching Associate 31 $104,136
+26 (160) Senior Library Assistant 20 $99,838
+27 (161) Graduate Assistant 226 $78,187
+28 NINE MONTH EDUCATIONAL AND GENERAL
+29 ACADEMIC POSITIONS
+30 (162) Walton College of Business Faculty 148
+31 Distinguished Professor - WCOB $402,727
+32 University Professor $388,027
+33 Professor $373,327
+34 Associate Professor $290,365
+35 Assistant Professor $265,477
+36 (163) Faculty 946
+9 03/30/2026 10:48:10 AM HAR103
+
+SB41
+1 Distinguished Professor $331,847
+2 Distinguished Professor - Law $260,639
+3 University Professor $248,884
+4 Professor - Law $243,538
+5 Professor $237,622
+6 Associate Professor - Law $209,882
+7 Associate Professor $195,073
+8 Assistant Professor - Law $195,073
+9 Assistant Professor $189,097
+10 Instructor $125,703
+11 Lecturer $111,330
+12 (164) College of Engineering Faculty 142
+13 Distinguished Prof. - Engineering $383,294
+14 University Professor $324,844
+15 Professor $281,518
+16 Associate Professor $234,598
+17 Assistant Professor $195,498
+18 (165) Senior Graduate Assistant 115 $132,640
+19 (166) Research Associate 2 $123,113
+20 (167) Graduate Assistant 440 $78,187
+21 ARKANSAS GARVAN WOODLAND GARDENS
+22 TWELVE MONTH EDUCATIONAL AND GENERAL
+23 ADMINISTRATIVE POSITIONS
+24 (168) Project/Program Administrator 13
+25 Executive Project/Program Director $213,928
+26 Exec. Project/Program Manager $186,892
+27 Sr. Project/Program Director $172,738
+28 Project/Program Director $140,094
+29 Project/Program Manager $126,956
+30 Executive Assistant $118,680
+31 Project/Program Specialist $109,536
+32 (169) Exec. Dir. Arkansas Garvan Gardens 1 $160,443
+33 U of A FAYETTEVILLE
+34 TWELVE MONTH AUXILIARY ENTERPRISES
+35 POSITIONS
+36 (170) Vice Chancellor - Athletics 1 $703,794
+10 03/30/2026 10:48:10 AM HAR103
+
+SB41
+1 (171) Medical Director 1 $299,322
+2 (172) Exec. Associate Athletic Director 4 $265,477
+3 (173) Head Basketball Coach 2 $263,434
+4 (174) Head Football Coach 1 $263,434
+5 (175) Physician - Health Center 12 $260,928
+6 (176) Sr. Associate Athletic Director 5 $227,233
+7 (177) Project/Program Administrator 102
+8 Executive Project/Program Director $213,928
+9 Exec. Project/Program Manager $186,892
+10 Sr. Project/Program Director $172,738
+11 Project/Program Director $140,094
+12 Project/Program Manager $126,956
+13 Executive Assistant $118,680
+14 Project/Program Specialist $109,536
+15 (178) IT Pool 11
+16 Network Engineer $207,404
+17 Information Systems Manager $133,122
+18 Computer Network Coordinator $132,901
+19 Technical Support Staff $126,956
+20 Coordinator, Academic Computing $125,461
+21 Coord., Administrative Computing $125,461
+22 Coordinator of Information Tech. $123,806
+23 Website Developer/Programmer $123,806
+24 System Programmer/Web Developer $122,387
+25 Computer Systems Mgr. $112,475
+26 Database Administrator $110,019
+27 Systems Administrator $108,925
+28 Information Systems Security Spec. $106,894
+29 Institution Information Tech. Coord $104,736
+30 Assistant Database Administrator $100,790
+31 Computer Support Manager $100,708
+32 Information Systems Coordinator $100,708
+33 Senior Software Support Specialist $100,708
+34 Systems Specialist $100,708
+35 Information Technology Manager $99,493
+36 Network Support Specialist $96,834
+11 03/30/2026 10:48:10 AM HAR103
+
+SB41
+1 Senior Software Support Analyst $96,834
+2 Tech Support/Systems Admin. $95,330
+3 Tech Support/Applications Support $95,330
+4 Information Systems Business Mgr. $93,110
+5 Security Analyst $93,110
+6 Systems Analyst $93,110
+7 Information Technology Specialist $91,166
+8 Computer Support Coordinator $89,529
+9 Software Support Analyst $89,529
+10 Systems Applications Supervisor $89,529
+11 Computer Operations Coordinator $86,085
+12 Systems Coordination Analyst $86,085
+13 PC Support Specialist $84,480
+14 Computer Support Specialist $82,775
+15 Database Analyst $82,775
+16 Digital Broadcast Specialist $79,590
+17 Network Support Analyst $79,590
+18 Website Developer $79,590
+19 Information Systems Analyst $76,530
+20 Info Systems Security Analyst $76,530
+21 Computer Support Analyst $76,530
+22 Software Support Specialist $73,587
+23 Telecommunications Supervisor $73,587
+24 Media Specialist $72,215
+25 Computer Support Technician $70,756
+26 Help Desk Specialist $70,756
+27 Computer Operator $68,035
+28 Network Analyst $68,035
+29 Telecommunications Specialist $68,035
+30 Multimedia Specialist $64,199
+31 Information Technology Assistant $60,483
+32 Computer Lab Technician $58,156
+33 Multimedia Technician $52,766
+34 Audiovisual Laboratory Assistant $48,785
+35 (179) Assoc. Dir. of Athletics 6 $203,522
+36 (180) Asst. Football Coach 9 $192,141
+12 03/30/2026 10:48:10 AM HAR103
+
+SB41
+1 (181) Defensive Coordinator 1 $192,141
+2 (182) Offensive Coordinator 1 $192,141
+3 (183) Head Gymnastics Coach 1 $179,751
+4 (184) Head Track Coach 2 $179,751
+5 (185) Assistant Director of Athletics 8 $172,806
+6 (186) Director of Counseling 1 $170,846
+7 (187) Dir. of Residence Life 1 $169,591
+8 (188) Asst. Basketball Coach 6 $169,273
+9 (189) Head Baseball Coach 1 $157,850
+10 (190) Head Coach 2 $157,850
+11 (191) Head Golf Coach 2 $157,850
+12 (192) Head Soccer Coach 1 $157,850
+13 (193) Head Softball Coach 1 $157,850
+14 (194) Head Strength & Conditioning Coach 1 $157,850
+15 (195) Head Swimming Coach 1 $157,850
+16 (196) Head Tennis Coach 2 $157,850
+17 (197) Head Volleyball Coach 1 $157,850
+18 (198) Nutritionist 2 $149,394
+19 (199) Marketing / Promotions Manager 3 $147,464
+20 (200) Stadium Manager 1 $147,464
+21 (201) Head Athletic Trainer 3 $136,813
+22 (202) Advanced Practice Nurse 7 $131,305
+23 (203) Patient Care Supervisor 1 $129,112
+24 (204) Project Coordinator 11 $125,823
+25 (205) Mental Health Clinician 24 $125,706
+26 (206) Pilot 4 $125,556
+27 (207) Academic Counselor 14 $124,517
+28 (208) Student Development Specialist 14 $119,579
+29 (209) Mental Health Professional I 3 $115,261
+30 (210) Asst. Swimming Coach 2 $114,304
+31 (211) Associate for Administration 5 $114,304
+32 (212) Asst. Tennis Coach 2 $114,304
+33 (213) Asst. Volleyball Coach 2 $114,304
+34 (214) Media Facilities Coordinator 6 $114,304
+35 (215) Assistant Golf Coach 2 $109,731
+36 (216) Assistant Gymnastics Coach 2 $109,731
+13 03/30/2026 10:48:10 AM HAR103
+
+SB41
+1 (217) Assistant Softball Coach 2 $109,731
+2 (218) Asst. Track Coach 4 $109,731
+3 (219) Assistant Coach 13 $109,730
+4 (220) Asst. Baseball Coach 2 $109,730
+5 (221) Asst. Soccer Coach 2 $109,730
+6 (222) Registered Nurse III 10 $107,223
+7 (223) Fiscal Support Pool 23
+8 Fiscal Support Manager $95,029
+9 Fiscal Support Supervisor $78,106
+10 Accountant II $75,103
+11 Accountant I $72,215
+12 Fiscal Support Analyst $69,437
+13 Fiscal Support Specialist $61,729
+14 Accounting Technician $57,071
+15 Fiscal Support Technician $52,766
+16 (224) Asst. Trainer 18 $87,070
+17 (225) UAF Assistant Business Manager 1 $84,480
+18 (226) Procurement Coordinator 1 $81,232
+19 (227) Graduate Assistant 14 $78,187
+20 (228) Medical Technologist Supervisor 1 $78,106
+21 (229) Skilled Trades Pool 57
+22 Skilled Trades Foreman $76,530
+23 Skilled Trades Supervisor $73,587
+24 Skilled Tradesman $70,756
+25 Skilled Trades Helper $53,769
+26 Apprentice Tradesman $47,801
+27 (230) Coord. of Sports Information 1 $75,103
+28 (231) Associate Bookstore Manager 1 $72,215
+29 (232) Buyer 1 $72,215
+30 (233) HEI Program Coordinator 23 $72,215
+31 (234) Administrative Support Pool 40
+32 Administrative Assistant $69,437
+33 Administrative Analyst $69,437
+34 Administrative Support Supervisor $64,199
+35 Administrative Specialist III $61,729
+36 Administration Support Specialist $61,729
+14 03/30/2026 10:48:10 AM HAR103
+
+SB41
+1 Administrative Specialist II $54,877
+2 Administrative Support Specialist $54,877
+3 Administrative Specialist I $48,785
+4 Extra Help Assistant $40,098
+5 (235) Medical Records Supervisor 2 $69,437
+6 (236) Medical Technologist 8 $69,437
+7 (237) Transit Operations Supervisor 5 $69,437
+8 (238) Food Service Pool 1
+9 Food Preparation Manager $66,767
+10 Food Preparation Supervisor $59,355
+11 Food Preparation Coordinator $52,766
+12 Food Preparation Specialist $45,105
+13 Food Preparation Technician $41,702
+14 (239) Warehouse Manager 2 $66,767
+15 (240) Inventory Control Manager 3 $64,199
+16 (241) Landscape Supervisor 1 $64,199
+17 (242) Legal Support Specialist 1 $64,199
+18 (243) Licensed Practical Nurse 4 $64,199
+19 (244) Logistics Manager 1 $64,199
+20 (245) Medical Billing Specialist 4 $64,199
+21 (246) Assistant Bookstore Manager 1 $61,729
+22 (247) Auto/Diesel Mechanic 2 $61,729
+23 (248) Medical Records Technician 4 $61,729
+24 (249) Athletic Facilities Supervisor 10 $59,355
+25 (250) Coordinator of Housekeeping 7 $59,355
+26 (251) Collector 1 $57,071
+27 (252) Landscape Specialist 1 $57,071
+28 (253) Vehicle Facilities Coordinator 4 $57,071
+29 (254) Laboratory Technician 1 $57,071
+30 (255) Certified Nursing Assistant 8 $54,877
+31 (256) Institutional Bus Driver 41 $54,877
+32 (257) Cashier 3 $52,766
+33 (258) Maintenance Assistant 5 $52,766
+34 (259) Radio Dispatch Operator 5 $50,737
+35 (260) Purchasing Assistant 1 $48,785
+36 (261) Equipment Operator 1 $46,909
+15 03/30/2026 10:48:10 AM HAR103
+
+SB41
+1 (262) Parking Control Officer 12 $46,909
+2 (263) Shipping & Receiving Clerk 3 $46,909
+3 (264) Institutional Services Supervisor 8 $45,105
+4 (265) Institutional Services Assistant 77 $43,370
+5 MAX. NO. OF EMPLOYEES 5,591
+6
+7 SECTION 2. EXTRA HELP - OPERATIONS. There is hereby authorized, for
+8 the University of Arkansas - Fayetteville for the 2026-2027 fiscal year, the
+9 following maximum number of part-time or temporary employees, to be known as
+10 "Extra Help", payable from funds appropriated herein for such purposes:
+11 three thousand two hundred eight (3,208) temporary or part-time employees,
+12 when needed, at rates of pay not to exceed those provided in the Uniform
+13 Classification and Compensation Act, or its successor, or this act for the
+14 appropriate classification.
+15
+16 SECTION 3. APPROPRIATION - STATE OPERATIONS. There is hereby
+17 appropriated, to the University of Arkansas, to be payable from the
+18 University of Arkansas Fund, for personal services and operating expenses of
+19 the University of Arkansas - Fayetteville for the fiscal year ending June 30,
+20 2027, the following:
+21
+22 ITEM FISCAL YEAR
+23 NO. 2026-2027
+24 (01) REGULAR SALARIES $117,500,000
+25 (02) PERSONAL SERVICES MATCHING 27,800,000
+26 (03) MAINT. & GEN. OPERATION
+27 (A) OPER. EXPENSE 12,760,942
+28 (B) CONF. & TRAVEL 0
+29 (C) PROF. FEES 0
+30 (D) CAP. OUTLAY 0
+31 (E) DATA PROC. 0
+32 (04) CONTINGENCY 7,180,796
+33 TOTAL AMOUNT APPROPRIATED $165,241,738
+34
+35 SECTION 4. APPROPRIATION - CASH FUNDS. There is hereby appropriated,
+36 to the University of Arkansas, to be payable from cash funds as defined by
+16 03/30/2026 10:48:10 AM HAR103
+
+SB41
+1 Arkansas Code 19-4-801, for personal services and operating expenses of the
+2 University of Arkansas - Fayetteville for the fiscal year ending June 30,
+3 2027, the following:
+4
+5 ITEM FISCAL YEAR
+6 NO. 2026-2027
+7 (01) REGULAR SALARIES $390,000,000
+8 (02) EXTRA HELP 35,000,000
+9 (03) OVERTIME 3,500,000
+10 (04) PERSONAL SERVICES MATCHING 85,500,000
+11 (05) MAINT. & GEN. OPERATION
+12 (A) OPER. EXPENSE 237,550,000
+13 (B) CONF. & TRAVEL 20,000,000
+14 (C) PROF. FEES 72,000,000
+15 (D) CAP. OUTLAY 75,000,000
+16 (E) DATA PROC. 0
+17 (06) CAPITAL IMPROVEMENTS 180,000,000
+18 (07) DEBT SERVICE 88,600,000
+19 (08) PROMOTIONAL ITEMS 2,500,000
+20 TOTAL AMOUNT APPROPRIATED $1,189,650,000
+21
+22 SECTION 5. APPROPRIATION - UNIVERSITY OF ARKANSAS SCHOOL OF LAW. There
+23 is hereby appropriated, to the University of Arkansas, to be payable from the
+24 University of Arkansas Fund, from special revenues received from additional
+25 uniform filing fees in circuit court as authorized by Arkansas Code Annotated
+26 16-10-314, for expenses of the University of Arkansas - Fayetteville - School
+27 of Law for the fiscal year ending June 30, 2027, the following:
+28
+29 ITEM FISCAL YEAR
+30 NO. 2026-2027
+31 (01) UNIVERSITY OF ARKANSAS SCHOOL OF LAW
+32 EXPENSES $800,000
+33
+34 SECTION 6. APPROPRIATION - COLLEGE OF EDUCATION AND HEALTH PROFESSIONS
+35 - PARTNERS FOR INCLUSIVE COMMUNITIES. There is hereby appropriated, to the
+36 University of Arkansas, to be payable from the University of Arkansas Fund,
+17 03/30/2026 10:48:10 AM HAR103
+
+SB41
+1 for personal services, maintenance and operating expenses, matching funds; or
+2 grants for the development of a state center and satellite centers to provide
+3 training, consultation, and support to families and professionals for autism
+4 and related disabilities across the State, of the University of Arkansas -
+5 Fayetteville - Partners for Inclusive Communities for the fiscal year ending
+6 June 30, 2027, the following:
+7
+8 ITEM FISCAL YEAR
+9 NO. 2026-2027
+10 (01) PARTNERS FOR INCLUSIVE COMMUNITIES -
+11 PERSONAL SERVICES, MAINTENANCE AND
+12 OPERATING EXPENSES, MATCHING, AND
+13 GRANTS $250,000
+14
+15 SECTION 7. COMPLIANCE WITH OTHER LAWS. Disbursement of funds
+16 authorized by this act shall be limited to the appropriation for such agency
+17 and funds made available by law for the support of such appropriations; and
+18 the restrictions of the State Procurement Law, the General Accounting and
+19 Budgetary Procedures Law, the Revenue Stabilization Law, the Regular Salary
+20 Procedures and Restrictions Act, the Higher Education Expenditure Restriction
+21 Act, or their successors, and other fiscal control laws of this State, where
+22 applicable, and regulations promulgated by the Department of Finance and
+23 Administration, as authorized by law, shall be strictly complied with in
+24 disbursement of said funds.
+25
+26 SECTION 8. LEGISLATIVE INTENT. It is the intent of the General
+27 Assembly that any funds disbursed under the authority of the appropriations
+28 contained in this act shall be in compliance with the stated reasons for
+29 which this act was adopted, as evidenced by the Agency Requests, Executive
+30 Recommendations and Legislative Recommendations contained in the budget
+31 manuals prepared by the Department of Finance and Administration, letters, or
+32 summarized oral testimony in the official minutes of the Arkansas Legislative
+33 Council or Joint Budget Committee which relate to its passage and adoption.
+34
+35 SECTION 9. EMERGENCY CLAUSE. It is found and determined by the General
+36 Assembly, that the Constitution of the State of Arkansas prohibits the
+18 03/30/2026 10:48:10 AM HAR103
+
+SB41
+1 appropriation of funds for more than a one (1) year period; that the
+2 effectiveness of this Act on July 1, 2026 is essential to the operation of
+3 the agency for which the appropriations in this Act are provided, and that in
+4 the event of an extension of the legislative session, the delay in the
+5 effective date of this Act beyond July 1, 2026 could work irreparable harm
+6 upon the proper administration and provision of essential governmental
+7 programs. Therefore, an emergency is hereby declared to exist and this Act
+8 being necessary for the immediate preservation of the public peace, health
+9 and safety shall be in full force and effect from and after July 1, 2026.
+10
+11
+12 APPROVED: 5/1/26
+13
+14
+15
+16
+17
+18
+19
+20
+21
+22
+23
+24
+25
+26
+27
+28
+29
+30
+31
+32
+33
+34
+35
+36
+19 03/30/2026 10:48:10 AM HAR103

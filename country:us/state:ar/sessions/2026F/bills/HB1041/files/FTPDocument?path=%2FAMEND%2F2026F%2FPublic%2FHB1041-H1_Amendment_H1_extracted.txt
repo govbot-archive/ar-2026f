@@ -1,0 +1,78 @@
+Title: 
+Official Title: 
+Source: versions - Amendment H1
+Media Type: application/pdf
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+Hall of the House of Representatives
+95th General Assembly - Fiscal Session, 2026
+Amendment Form
+JBC 04/16/26 (2b)
+______________________________________________________________________
+Subtitle of House Bill 1041
+AN ACT FOR THE SECRETARY OF STATE APPROPRIATION FOR THE 2026-2027 FISCAL
+YEAR.
+______________________________________________________________________
+Amendment No. 1 to House Bill 1041
+Amend House Bill 1041 as originally introduced:
+Page 1, delete SECTION 1 in its entirety and replace with:
+" SECTION 1. REGULAR SALARIES - OPERATIONS. There is hereby established
+for the Secretary of State for the 2026-2027 fiscal year, the following
+maximum number of regular employees.
+Maximum Annual
+Maximum Salary Rate
+Item Class No. of Fiscal Year
+No. Code Title Employees 2026-2027
+(1) Q171U SEC OF STATE CHIEF DEPUTY 1 $160,067
+(2) Q172U SEC OF STATE DEPUTY 2 $143,440
+(3) Q580U SEC OF STATE MANAGING DIRECTOR 1 $132,095
+(4) Q173U SEC OF STATE GENERAL COUNSEL 1 $128,543
+(5) Q176U SEC OF STATE DEPARTMENT DIRECTOR 8 $115,196
+(6) Q178U SEC OF STATE CAPITOL POLICE CHIEF 1 $115,196
+(7) Q581U SEC OF STATE DEPUTY GENERAL COUNSEL 1 $106,659
+(8) Q177U SEC OF STATE ASSOCIATE COUNSEL 1 $95,356
+(9) Q181U SEC OF STATE POLICE CAPTAIN 1 $90,000
+(10) Q183U SEC OF STATE DEPARTMENT MANAGER 7 $86,050
+(11) Q440U SEC OF STATE CAPITOL POLICE LIEUTENANT 1 $84,000
+(12) Q441U SEC OF STATE TRAINING SERGEANT 1 $82,500
+(13) Q187U SEC OF STATE POLICE SERGEANT 6 $78,500
+(14) Q197U SEC OF STATE PROJECT COORDINATOR II 4 $78,227
+(15) Q198U SEC OF STATE BUSINESS ACCOUNTANT 3 $74,316
+(16) Q201U SEC OF STATE CORPORAL 44 $71,295
+(17) Q191U SEC OF STATE ELECTION COORDINATOR 8 $71,115
+*.JAR137*
+JAR137 - 04-16-2026 10:11:44 Page 1 of 2
+
+(18) Q193U SEC OF STATE MASTER TRADESPERSON 5 $71,115
+(19) Q212U SEC OF STATE BLDGS & GRND SUPERVISOR I 5 $71,115
+(20) Q195U SEC OF STATE INFO TECH ADMINISTRATOR 2 $69,633
+(21) Q194U SEC OF STATE CREATIVE SPECIALIST III 4 $69,000
+(22) Q582U SEC OF STATE OFFICE MANAGER 2 $69,000
+(23) Q231U SEC OF STATE PROJECT COORDINATOR I 3 $67,560
+(24) Q209U SEC OF STATE TRADESPERSON 4 $66,607
+(25) Q200U SEC OF STATE CUSTOMER SVCS COORD 1 $66,607
+(26) Q210U SEC OF STATE CORPORATIONS REP III 4 $64,650
+(27) Q218U SEC OF STATE BUSINESS ASSISTANT 5 $62,500
+(28) Q203U SEC OF STATE CREATIVE SPECIALIST II 4 $61,500
+(29) Q208U SEC OF STATE MAINTENANCE WORKER II 3 $60,552
+(30) Q215U SEC OF STATE ADMINISTRATIVE ASST III 9 $58,773
+(31) Q219U SEC OF STATE CORPORATIONS REP II 17 $53,429
+(32) Q216U SEC OF STATE ADMINISTRATIVE ASST II 7 $48,645
+(33) Q221U SEC OF STATE FACILITIES SVC REP 14 $48,645
+(34) Q222U SEC OF STATE MAINTENANCE WORKER I 3 $48,645
+(35) Q225U SEC OF STATE DISPATCHER 3 $45,500
+(36) Q229U SEC OF STATE MAIL CLERK 1 $45,000
+MAX. NO. OF EMPLOYEES 187"
+AND
+Page 3, line 34, delete "$11,883,606" and replace with "$12,239,181"
+AND
+Page 3, line 36, delete "4,264,439" and replace with "4,406,669"
+AND
+Page 4, line 11, delete " $25,201,841" and replace with " $25,699,646".
+The Amendment was read ________________________________________________________________________________
+By: Joint Budget Committee
+JAR/JAR - 04-16-2026 10:11:45 _________________________
+JAR137 Chief Clerk
+JAR137 - 04-16-2026 10:11:44 Amendment No. 1 to House Bill 1041 Page 2 of 2

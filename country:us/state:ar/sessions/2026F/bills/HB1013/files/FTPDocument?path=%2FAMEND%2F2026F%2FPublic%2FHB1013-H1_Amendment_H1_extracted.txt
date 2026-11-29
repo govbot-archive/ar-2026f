@@ -1,0 +1,27 @@
+Title: 
+Official Title: 
+Source: versions - Amendment H1
+Media Type: application/pdf
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+Hall of the House of Representatives
+95th General Assembly - Fiscal Session, 2026
+Amendment Form
+JBC 4/14/2026 (25)
+______________________________________________________________________
+Subtitle of House Bill 1013
+AN ACT FOR THE UNIVERSITY OF ARKANSAS COMMUNITY COLLEGE AT RICH
+MOUNTAIN APPROPRIATION FOR THE 2026-2027 FISCAL YEAR.
+______________________________________________________________________
+Amendment No. 1 to House Bill 1013
+Amend House Bill 1013 as originally introduced:
+Page 7, line 7, delete "1,750,000" and substitute "13,750,000"
+AND
+Page 7, line 9, delete " $18,875,000" and substitute " $30,875,000".
+*.HAR141*
+The Amendment was read ________________________________________________________________________________
+By: Representative Maddox
+HAR/HAR - 04-14-2026 01:08:31 _________________________
+HAR141 Chief Clerk

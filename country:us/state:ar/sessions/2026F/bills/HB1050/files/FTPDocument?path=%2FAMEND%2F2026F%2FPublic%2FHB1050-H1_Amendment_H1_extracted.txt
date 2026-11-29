@@ -1,0 +1,25 @@
+Title: 
+Official Title: 
+Source: versions - Amendment H1
+Media Type: application/pdf
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+Hall of the House of Representatives
+95th General Assembly - Fiscal Session, 2026
+Amendment Form
+JBC 04/14/26 (5b)
+______________________________________________________________________
+Subtitle of House Bill 1050
+AN ACT FOR THE OFFICE OF THE TREASURER OF STATE - AMENDMENT 74
+PROPERTY TAX APPROPRIATION FOR THE 2026-2027 FISCAL YEAR.
+______________________________________________________________________
+Amendment No. 1 to House Bill 1050
+Amend House Bill 1050 as originally introduced:
+Page 1, line 32, delete "$1,750,000,000" and insert "$1,800,000,000".
+*.JAR131*
+The Amendment was read ________________________________________________________________________________
+By: Joint Budget Committee
+JAR/JAR - 04-14-2026 01:08:26 _________________________
+JAR131 Chief Clerk

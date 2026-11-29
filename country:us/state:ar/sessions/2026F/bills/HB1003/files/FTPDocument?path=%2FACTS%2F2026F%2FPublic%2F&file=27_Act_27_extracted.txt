@@ -1,0 +1,324 @@
+Title: 
+Official Title: 
+Source: versions - Act 27
+Media Type: application/pdf
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+Stricken language would be deleted from and underlined language would be added to present law.
+Act 27 of the Fiscal Session
+1 State of Arkansas
+A Bill
+2 95th General Assembly
+3 Fiscal Session, 2026 HOUSE BILL 1003
+4
+5 By: House Management
+6
+7
+For An Act To Be Entitled
+8
+9 AN ACT TO MAKE AN APPROPRIATION FOR PERSONAL SERVICES
+10 AND OPERATING EXPENSES FOR THE ARKANSAS HOUSE OF
+11 REPRESENTATIVES - STAFF FOR THE FISCAL YEAR ENDING
+12 JUNE 30, 2027; AND FOR OTHER PURPOSES.
+13
+14
+Subtitle
+15
+16 AN ACT FOR THE ARKANSAS HOUSE OF
+17 REPRESENTATIVES - STAFF APPROPRIATION
+18 FOR THE 2026-2027 FISCAL YEAR.
+19
+20
+21 BE IT ENACTED BY THE GENERAL ASSEMBLY OF THE STATE OF ARKANSAS:
+22
+23 SECTION 1. REGULAR SALARIES - HOUSE STAFF. There is hereby established
+24 for the Arkansas House of Representatives for the 2026-2027 fiscal year, the
+25 following maximum number of regular employees.
+26
+27 Maximum Annual
+28 Maximum Salary Rate
+29 Item No. of Fiscal Year
+30 No. Title Employees 2026-2027
+31 (1) CHIEF OF STAFF 1 GRADE EXE04
+32 (2) CHIEF COUNSEL/PARLIAMENTARIAN 1 GRADE EXE03
+33 (3) COORD LEGISLATIVE SERV 1 GRADE EXE01
+34 (4) CHIEF INFORMATION OFFICER 1 GRADE SPC08
+35 (5) CHIEF CLERK/FISCAL OFFICER 1 GRADE SPC08
+36 (6) DIRECTOR OF MEMBER SERVICES 1 GRADE SPC08
+*JAR123*
+04/01/2026 2:36:06 PM JAR123
+
+HB1003
+1 (7) DIRECTOR OF OPS/EXEC ADMIN TO SPEAKER 1 GRADE SPC08
+2 (8) HOUSE PROPERTIES & FACILITIES MGR 1 GRADE SPC03
+3 (9) ASST CHIEF CLERK/ASST FISCAL OFFICER 1 GRADE SPC02
+4 (10) COMMUNICATIONS SPECIALIST/PHOTOGRAPHER 1 GRADE SPC01
+5 (11) ADMIN SPECIALIST/TRAVEL COORDINATOR 1 GRADE SGS10
+6 (12) ADMINISTRATIVE SPECIALIST 1 GRADE SGS09
+7 (13) ADMINISTRATIVE RECEPTIONIST 2 GRADE SGS06
+8 (14) COMMUNICATIONS SPECIALIST/SOUND CLERK 1 GRADE SGS06
+9 (15) DEPUTY HOUSE PROPERTIES & FACILITIES COORD 1 GRADE SGS06
+10 (16) ASST HOUSE PROPERTIES & FACILITIES MGR II 1 GRADE SGS04
+11 (17) ASST HOUSE PROPERTIES & FACILITIES MGR I 1 GRADE SGS03
+12 (18) CHIEF SECURITY OFFICER/SERGEANT AT ARMS 1 GRADE LES05
+13 (19) COMMUNICATIONS SPECIALIST/VIDEOGRAPHER 1 GRADE IST07
+14 MAX. NO. OF EMPLOYEES 20
+15
+16 SECTION 2. EXTRA HELP. There is hereby authorized, for the Arkansas
+17 House of Representatives for the 2026-2027 fiscal year, the following maximum
+18 number of part-time or temporary employees, to be known as "Extra Help",
+19 payable from funds appropriated herein for such purposes: seven (7) temporary
+20 or part-time employees, when needed, at rates of pay not to exceed those
+21 provided in the Uniform Classification and Compensation Act, or its
+22 successor, or this act for the appropriate classification.
+23
+24 SECTION 3. APPROPRIATION - STAFF. There is hereby appropriated, to the
+25 Arkansas House of Representatives, to be payable from the State Central
+26 Services Fund, for personal services and operating expenses of the Arkansas
+27 House of Representatives for the fiscal year ending June 30, 2027, the
+28 following:
+29
+30 ITEM FISCAL YEAR
+31 NO. 2026-2027
+32 (01) REGULAR SALARIES $1,662,250
+33 (02) EXTRA HELP 75,000
+34 (03) PERSONAL SERV MATCHING 449,602
+35 (04) MAINTENANCE & GENERAL OPERATIONS 75,000
+36 (05) MAINT. & GEN. OPERATION
+2 04/01/2026 2:36:06 PM JAR123
+
+HB1003
+1 (A) OPER. EXPENSE 0
+2 (B) CONF. & TRAVEL 0
+3 (C) PROF. FEES 25,000
+4 (D) CAP. OUTLAY 0
+5 (E) DATA PROC. 0
+6 TOTAL AMOUNT APPROPRIATED $2,286,852
+7
+8 SECTION 4. APPROPRIATION - INSTITUTE. There is hereby appropriated, to
+9 the Arkansas House of Representatives, to be payable from the Constitutional
+10 Officers Fund, for payment of per diem and mileage of members and newly
+11 elected members who attend the Institute of Legislative Procedure, House
+12 Legislative Orientation, and any other briefing meetings held prior to the
+13 convening of a Legislative Session of the General Assembly, the sum
+14 of...................................................................$50,000.
+15
+16 SECTION 5. APPROPRIATION - INFORMATION TECHNOLOGY. There is hereby
+17 appropriated, to the Arkansas House of Representatives, to be payable from
+18 the State Central Services Fund, for operating expenses required in
+19 continuing the automating of the legislative process of the Arkansas House of
+20 Representatives for the fiscal year ending June 30, 2027, the following:
+21
+22 ITEM FISCAL YEAR
+23 NO. 2026-2027
+24 (01) MAINT. & GEN. OPERATION
+25 (A) OPER. EXPENSE $25,000
+26 (B) CONF. & TRAVEL 0
+27 (C) PROF. FEES 0
+28 (D) CAP. OUTLAY 125,000
+29 (E) DATA PROC. 0
+30 TOTAL AMOUNT APPROPRIATED $150,000
+31
+32 SECTION 6. REGULAR SALARIES - MEMBER SERVICES. There is hereby
+33 established for the Arkansas House of Representatives - Member Services for
+34 the 2026-2027 fiscal year, the following maximum number of regular employees.
+35
+36 Maximum Annual
+3 04/01/2026 2:36:06 PM JAR123
+
+HB1003
+1 Maximum Salary Rate
+2 Item No. of Fiscal Year
+3 No. Title Employees 2026-2027
+4 (1) HOUSE SPECIAL PROJECTS/GRANTS COORDINATOR 1 GRADE SGS11
+5 (2) HOUSE LEGIS ANALYST/SESSION EMPLOYEE III 6 GRADE SGS10
+6 (3) HOUSE LEGIS ANALYST/SESSION EMPLOYEE II 3 GRADE SGS07
+7 (4) HOUSE LEGIS ANALYST/SESSION EMPLOYEE I 2 GRADE SGS06
+8 (5) HOUSE LEGISLATIVE COMMITTEE SECRETARY 1 GRADE SGS05
+9 MAX. NO. OF EMPLOYEES 13
+10
+11 SECTION 7. APPROPRIATION - MEMBER SERVICES. There is hereby
+12 appropriated, to the Arkansas House of Representatives, to be payable from
+13 the State Central Services Fund, for personal services and operating expenses
+14 of the Arkansas House of Representatives - Member Services for the fiscal
+15 year ending June 30, 2027, the following:
+16
+17 ITEM FISCAL YEAR
+18 NO. 2026-2027
+19 (01) REGULAR SALARIES $969,285
+20 (02) EXTRA HELP 25,000
+21 (03) PERSONAL SERV MATCHING 271,399
+22 (04) MAINT. & GEN. OPERATION
+23 (A) OPER. EXPENSE 10,000
+24 (B) CONF. & TRAVEL 0
+25 (C) PROF. FEES 0
+26 (D) CAP. OUTLAY 0
+27 (E) DATA PROC. 0
+28 TOTAL AMOUNT APPROPRIATED $1,275,684
+29
+30 SECTION 8. REGULAR SALARIES - SUPPLEMENTAL STAFFING. There is hereby
+31 established for the Arkansas House of Representatives - Supplemental Staffing
+32 for the 2026-2027 fiscal year, the following maximum number of regular
+33 employees.
+34
+35 Maximum Annual
+36 Maximum Salary Rate
+4 04/01/2026 2:36:06 PM JAR123
+
+HB1003
+1 Item No. of Fiscal Year
+2 No. Title Employees 2026-2027
+3 (1) HOUSE LEGISLATIVE ANALYST II 5 GRADE SGS07
+4 (2) HOUSE LEGISLATIVE ANALYST 2 GRADE SGS06
+5 (3) MANAGEMENT PROJECT ANALYST 1 GRADE SGS05
+6 (4) HOUSE LEGIS COMMITTEE SECRETARY 3 GRADE SGS05
+7 MAX. NO. OF EMPLOYEES 11
+8
+9 SECTION 9. APPROPRIATION - SUPPLEMENTAL STAFFING. There is hereby
+10 appropriated, to the Arkansas House of Representatives, to be payable from
+11 the State Central Services Fund, for personal services and operating expenses
+12 of the Arkansas House of Representatives - Supplemental Staffing for the
+13 fiscal year ending June 30, 2027, the following:
+14
+15 ITEM FISCAL YEAR
+16 NO. 2026-2027
+17 (01) REGULAR SALARIES $670,000
+18 (02) PERSONAL SERV MATCHING 174,000
+19 (03) MAINT. & GEN. OPERATION
+20 (A) OPER. EXPENSE 0
+21 (B) CONF. & TRAVEL 0
+22 (C) PROF. FEES 0
+23 (D) CAP. OUTLAY 0
+24 (E) DATA PROC. 0
+25 TOTAL AMOUNT APPROPRIATED $844,000
+26
+27 SECTION 10. APPROPRIATION - HOUSE SELECT COMMITTEE EXPENSES. There is
+28 hereby appropriated, to the Arkansas House of Representatives, to be payable
+29 from the State Central Services Fund, for paying per diem, expenses and
+30 mileage to members of the House of Representatives attending regular and
+31 special meetings and other committee related activities of the House Select
+32 Committees for the fiscal year ending June 30, 2027, the following:
+33
+34 ITEM FISCAL YEAR
+35 NO. 2026-2027
+36 (01) PER DIEM, EXPENSES AND MILEAGE FOR
+5 04/01/2026 2:36:06 PM JAR123
+
+HB1003
+1 MEMBERS OF HOUSE SELECT COMMITTEES $50,000
+2
+3 SECTION 11. APPROPRIATION - REAPPROPRIATION - CONSTITUTIONAL OFFICERS
+4 FUND. There is hereby appropriated, to the Arkansas House of
+5 Representatives, to be payable from the Constitutional Officers Fund, for the
+6 balance remaining on June 30, 2026, in the appropriations enacted to defray
+7 any necessary expenses of the House of Representatives of the Ninety-Fifth
+8 General Assembly, Section 2 of Act 1 of 2025, Sections 4 and 11 of Act 871 of
+9 2025, and HB1001 as introduced in the 2026 Fiscal Session, there to be used
+10 for the same purposes of the Arkansas House of Representatives of the Ninety-
+11 Fifth General Assembly, the sum in the aggregate not to exceed....$2,050,000.
+12
+13 SECTION 12. APPROPRIATION - REAPPROPRIATION - STATE CENTRAL SERVICES.
+14 There is hereby appropriated, to the Arkansas House of Representatives, to be
+15 payable from the State Central Services Fund, for the balance remaining on
+16 June 30, 2026 in the appropriations enacted to defray any necessary expenses
+17 of the House of Representatives of the Ninety-Fifth General Assembly,
+18 Sections 3, 5, 7, 9, 10 and 12 of Act 871 of 2025, there to be used for the
+19 same purposes of the Arkansas House of Representatives of the Ninety-Fifth
+20 General Assembly, the sum in the aggregate not to exceed..........$2,025,000.
+21
+22 SECTION 13. SPECIAL LANGUAGE. NOT TO BE INCORPORATED INTO THE ARKANSAS
+23 CODE NOR PUBLISHED SEPARATELY AS SPECIAL, LOCAL AND TEMPORARY LAW. USES OF
+24 FUNDS. The funds appropriated in this Act shall be used to defray the
+25 necessary expenses of the operation of the Office of the Speaker of the House
+26 of Representatives, the Office of the Chief of Staff, the Office of the
+27 Coordinator of House Legislative Services, the Office of Parliamentarian, the
+28 Chief Clerk's Office, House Member Services Office and other reasonable and
+29 necessary expenses of the House of Representatives of the General Assembly
+30 incurred during the fiscal year ending June 30, 2026 2027. Any balance
+31 remaining on June 30, 2025 2026 in the funds provided by this Act shall be
+32 made available for the fiscal year ending June 30, 2026 2027 and for the same
+33 purposes.
+34
+35 SECTION 14. SPECIAL LANGUAGE. NOT TO BE INCORPORATED INTO THE ARKANSAS
+36 CODE NOR PUBLISHED SEPARATELY AS SPECIAL, LOCAL AND TEMPORARY LAW. TRANSFER
+6 04/01/2026 2:36:06 PM JAR123
+
+HB1003
+1 AUTHORITY. If the Speaker of the House and the Chief of Staff or his or her
+2 designee determine that any item or portion thereof appropriation for a
+3 specific purpose is not needed for such purpose, they may certify such fact
+4 to the State Auditor Auditor of State and the State Auditor Auditor of State
+5 shall cause a transfer to be made between any appropriations authorized by
+6 the General Assembly for the House of Representatives.
+7
+8 SECTION 15. SPECIAL LANGUAGE. NOT TO BE INCORPORATED INTO THE ARKANSAS
+9 CODE NOR PUBLISHED SEPARATELY AS SPECIAL, LOCAL AND TEMPORARY LAW. SALARIES.
+10 In order that exceptionally well-qualified personnel may be recruited and
+11 retained, the House of Representatives may exceed the maximum salary levels
+12 by no more than twenty percent (20%) for no more than one-third (1/3) of the
+13 positions authorized in their operation appropriation act, may exceed the
+14 maximum salary levels for the purpose of merit adjustments for all positions,
+15 and may promote a maximum of two grades for no more than one-third (1/3) of
+16 the classified positions authorized in its operation appropriation act.
+17
+18 SECTION 16. SPECIAL LANGUAGE. NOT TO BE INCORPORATED INTO THE ARKANSAS
+19 CODE NOR PUBLISHED SEPARATELY AS SPECIAL, LOCAL AND TEMPORARY LAW.
+20 AUDIO/VISUAL POLICY. The appropriations provided herein to produce audio or
+21 video materials by or under the direction of the House of Representatives
+22 shall not be used for the following:
+23 (a) A person may not use audio or video materials produced by or under the
+24 direction of the House of Representatives in political or campaign
+25 advertising.
+26 (b) A person may not use audio or video materials produced by or under
+27 the direction of the House of Representatives for a commercial purpose.
+28 (1) In this section, "commercial purpose" means a purpose that
+29 is intended to result in a profit or other tangible benefit.
+30 (c) The House Management Committee may give permission to an entity to use
+31 the audio or video materials for public education governmental
+32 broadcast which shall not conflict with subsection (b).
+33
+34 SECTION 17. COMPLIANCE WITH OTHER LAWS. Disbursement of funds
+35 authorized by this act shall be limited to the appropriation for such agency
+36 and funds made available by law for the support of such appropriations; and
+7 04/01/2026 2:36:06 PM JAR123
+
+HB1003
+1 the restrictions of the State Procurement Law, the General Accounting and
+2 Budgetary Procedures Law, the Revenue Stabilization Law, the Regular Salary
+3 Procedures and Restrictions Act, or their successors, and other fiscal
+4 control laws of this State, where applicable, and regulations promulgated by
+5 the Department of Finance and Administration, as authorized by law, shall be
+6 strictly complied with in disbursement of said funds.
+7
+8 SECTION 18. LEGISLATIVE INTENT. It is the intent of the General
+9 Assembly that any funds disbursed under the authority of the appropriations
+10 contained in this act shall be in compliance with the stated reasons for
+11 which this act was adopted, as evidenced by the Agency Requests, Executive
+12 Recommendations and Legislative Recommendations contained in the budget
+13 manuals prepared by the Department of Finance and Administration, letters, or
+14 summarized oral testimony in the official minutes of the Arkansas Legislative
+15 Council or Joint Budget Committee which relate to its passage and adoption.
+16
+17 SECTION 19. EMERGENCY CLAUSE. It is found and determined by the
+18 General Assembly, that the Constitution of the State of Arkansas prohibits
+19 the appropriation of funds for more than a one (1) year period; that the
+20 effectiveness of this Act on July 1, 2026 is essential to the operation of
+21 the agency for which the appropriations in this Act are provided, and that in
+22 the event of an extension of the legislative session, the delay in the
+23 effective date of this Act beyond July 1, 2026 could work irreparable harm
+24 upon the proper administration and provision of essential governmental
+25 programs. Therefore, an emergency is hereby declared to exist and this Act
+26 being necessary for the immediate preservation of the public peace, health
+27 and safety shall be in full force and effect from and after July 1, 2026.
+28
+29
+30 APPROVED: 4/22/26
+31
+32
+33
+34
+35
+36
+8 04/01/2026 2:36:06 PM JAR123

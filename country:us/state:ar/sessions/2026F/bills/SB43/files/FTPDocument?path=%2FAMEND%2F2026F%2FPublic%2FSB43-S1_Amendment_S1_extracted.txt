@@ -1,0 +1,29 @@
+Title: 
+Official Title: 
+Source: versions - Amendment S1
+Media Type: application/pdf
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+ARKANSAS SENATE
+95th General Assembly - Fiscal Session, 2026
+Amendment Form
+JBC 4/14/2026 (28)
+______________________________________________________________________
+Subtitle of Senate Bill 43
+AN ACT FOR THE UNIVERSITY OF ARKANSAS - DIVISION OF AGRICULTURE
+APPROPRIATION FOR THE 2026-2027 FISCAL YEAR.
+______________________________________________________________________
+Amendment No. 1 to Senate Bill 43
+Amend Senate Bill 43 as originally introduced:
+Page 6, line 36, delete "$50,177,071" and substitute "$53,527,071"
+AND
+Page 7, line 3, delete "14,069,994" and substitute "14,719,994"
+AND
+Page 7, line 10, delete " $83,285,395" and substitute " $87,285,395".
+*.HAR143*
+The Amendment was read the first time, rules suspended and read the second time and _______________________
+By: Senator Caldwell
+HAR/HAR - 04-14-2026 01:15:35 _________________________
+HAR143 Secretary

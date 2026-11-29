@@ -1,0 +1,46 @@
+Title: 
+Official Title: 
+Source: versions - Amendment H1
+Media Type: application/pdf
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+Hall of the House of Representatives
+95th General Assembly - Fiscal Session, 2026
+Amendment Form
+JBC 04/14/26 (35)
+______________________________________________________________________
+Subtitle of House Bill 1006
+AN ACT FOR THE DEPARTMENT OF LABOR AND LICENSING - BOARDS AND
+COMMISSIONS APPROPRIATION FOR THE 2026-2027 FISCAL YEAR.
+______________________________________________________________________
+Amendment No. 1 to House Bill 1006
+Amend House Bill 1006 as originally introduced:
+Beginning on page 3, delete SECTIONS 5, 6, and 7 in their entirety and
+substitute the following:
+" SECTION 5. APPROPRIATION - STATE BOARD OF APPRAISERS, ABSTRACTERS, AND
+HOME INSPECTORS - OPERATIONS. There is hereby appropriated, to the
+Department of Labor and Licensing, to be payable from the State Board of
+Appraisers, Abstracters, and Home Inspectors Fund, for personal services and
+operating expenses of the Department of Labor and Licensing - State Board of
+Appraisers, Abstracters, and Home Inspectors - Operations for the fiscal year
+ending June 30, 2027, the following:
+ITEM FISCAL YEAR
+NO. 2026-2027
+(01) REGULAR SALARIES $304,474
+(02) PERSONAL SERVICES MATCHING 109,207
+(03) MAINT. & GEN. OPERATION
+(A) OPER. EXPENSE 226,388
+(B) CONF. & TRAVEL 18,153
+(C) PROF. FEES 41,727
+(D) CAP. OUTLAY 0
+(E) DATA PROC. 0
+TOTAL AMOUNT APPROPRIATED $699,949"
+AND
+Appropriately renumber subsequent SECTION numbers of the bill.
+*.KMW080*
+The Amendment was read ________________________________________________________________________________
+By: Joint Budget Committee
+KMW/KMW - 04-14-2026 12:47:41 _________________________
+KMW080 Chief Clerk

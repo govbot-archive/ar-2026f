@@ -1,0 +1,41 @@
+Title: 
+Official Title: 
+Source: versions - Amendment H1
+Media Type: application/pdf
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+Hall of the House of Representatives
+95th General Assembly - Fiscal Session, 2026
+Amendment Form
+JBC 04/21/26 (1)
+______________________________________________________________________
+Subtitle of House Bill 1017
+AN ACT FOR THE DEPARTMENT OF AGRICULTURE - PROMOTION BOARDS
+APPROPRIATION FOR THE 2026-2027 FISCAL YEAR.
+______________________________________________________________________
+Amendment No. 1 to House Bill 1017
+Amend House Bill 1017 as originally introduced:
+Page 4, Immediately following SECTION 7, insert a new SECTION to read as follows:
+" SECTION 8. SPECIAL LANGUAGE. NOT TO BE INCORPORATED INTO THE ARKANSAS
+CODE NOR PUBLISHED SEPARATELY AS SPECIAL, LOCAL AND TEMPORARY LAW.
+SERVICE CHARGE FEE WAIVER.
+(a)(1) After consultation with the Secretary of the Department of
+Agriculture, the Chief Fiscal Officer of the State may waive the deductions
+for the Constitutional Officers Fund and the State Central Services Fund
+required under §§ 19-21-103 and 19-21-105 for:
+(A) Collections of special revenue under § 2-9-112; or
+(B) The deductions under §§ 2-20-406(c)(1), 2-20-507(c)(1), 2-20-
+606(b)(2)(A), 2-20-805(c)(2), and 2-35-308(b)(1).
+(2) The Chief Fiscal Officer of the State shall notify the
+Treasurer of State and the secretary of the waiver.
+(b) The provision of this section shall be in effect only from July 1,
+2026 through June 30, 2027."
+AND
+Appropriately renumber the subsequent SECTION numbers of the bill.
+*.BSS062*
+The Amendment was read ________________________________________________________________________________
+By: Joint Budget Committee
+BSS/BSS - 04-21-2026 11:31:24 _________________________
+BSS062 Chief Clerk

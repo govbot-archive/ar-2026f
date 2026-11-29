@@ -1,0 +1,45 @@
+Title: 
+Official Title: 
+Source: versions - Amendment H1
+Media Type: application/pdf
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+Hall of the House of Representatives
+95th General Assembly - Fiscal Session, 2026
+Amendment Form
+JBC 4/16/20216 (2f)
+______________________________________________________________________
+Subtitle of House Bill 1036
+AN ACT FOR THE DEPARTMENT OF HEALTH APPROPRIATION FOR THE 2026-2027
+FISCAL YEAR.
+______________________________________________________________________
+Amendment No. 1 to House Bill 1036
+Amend House Bill 1036 as originally introduced:
+Page 5, line 36, delete "33" and substitute "32"
+AND
+Page 6, line 7, delete "319" and substitute "317"
+AND
+Page 6, line 31, delete "2,206" and substitute "2,203"
+AND
+Page 8, line 10, delete "$122,237,595" and substitute "$121,993,010"
+AND
+Page 8, line 12, delete "44,587,461" and substitute "44,531,278"
+AND
+Page 8, line 25, delete " $329,417,489" and substitute " $329,116,721"
+*.CJW031*
+CJW031 - 04-16-2026 10:33:32 Page 1 of 2
+
+AND
+Page 9, line 23, delete " $1,950,000" and substitute "$1,950,000"
+AND
+Page 9, line 23, insert a new line item immediately following line item (01)
+to read as follows:
+"(02) CONSTRUCTION 7,000,000
+TOTAL AMOUNT APPROPRIATED $8,950,000".
+The Amendment was read ________________________________________________________________________________
+By: Joint Budget Committee
+CJW/CJW - 04-16-2026 10:33:32 _________________________
+CJW031 Chief Clerk
+CJW031 - 04-16-2026 10:33:32 Amendment No. 1 to House Bill 1036 Page 2 of 2

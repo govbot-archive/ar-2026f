@@ -255,6 +255,7 @@
     "division_id": "ocd-division/country:us/state:ar"
   },
   "_processing": {
-    "logs_latest_update": "2026-11-29T16:36:53Z"
+    "logs_latest_update": "2026-11-29T16:36:53Z",
+    "text_extraction_latest_update": "2026-11-29T16:46:16.290212Z"
   }
 }

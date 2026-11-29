@@ -1,0 +1,27 @@
+Title: 
+Official Title: 
+Source: versions - Amendment S1
+Media Type: application/pdf
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+ARKANSAS SENATE
+95th General Assembly - Fiscal Session, 2026
+Amendment Form
+JBC 04/14/26 (4)
+______________________________________________________________________
+Subtitle of Senate Bill 32
+AN ACT FOR THE ADMINISTRATIVE OFFICE OF THE COURTS - COURT PERSONNEL
+APPROPRIATION FOR THE 2026-2027 FISCAL YEAR.
+______________________________________________________________________
+Amendment No. 1 to Senate Bill 32
+Amend Senate Bill 32 as originally introduced:
+Page 3, line 7, delete " 375,000" and insert " 481,929"
+AND
+Page 3, line 8, delete " $13,008,316" and insert " $13,115,245".
+*.JAR139*
+The Amendment was read the first time, rules suspended and read the second time and _______________________
+By: Joint Budget Committee
+JAR/JAR - 04-14-2026 12:51:24 _________________________
+JAR139 Secretary

@@ -1,0 +1,59 @@
+Title: 
+Official Title: 
+Source: versions - Amendment S2
+Media Type: application/pdf
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+ARKANSAS SENATE
+95th General Assembly - Fiscal Session, 2026
+Amendment Form
+JBC 04/23/26 (1n)
+______________________________________________________________________
+Subtitle of Senate Bill 7
+AN ACT FOR THE DEPARTMENT OF COMMERCE - STATE INSURANCE DEPARTMENT
+APPROPRIATION FOR THE 2026-2027 FISCAL YEAR.
+______________________________________________________________________
+Amendment No. 2 to Senate Bill 7
+Amend Senate Bill 7 as engrossed S4/15/26 (version: 4/15/26 01:51:51 PM):
+Page 13, immediately following SECTION 27, insert the following SECTION:
+" SECTION 28. Arkansas Code § 23-86-119(a)(1), concerning information
+required to be disclosed to policyholders, is amended to read as follows:
+(a)(1) Upon request from a policyholder with more than fifty (50)
+twenty-five (25) insured employees under a comprehensive group health
+insurance policy, an insurer issuing or delivering a group accident and
+health insurance policy in this state shall provide to the policyholder the
+following information for the most recent twelve-month period or for the
+entire period of coverage, whichever is shorter:
+(A)(i) A monthly premium, claims, and enrollment report.
+(ii) A monthly premium, claims, and enrollment
+report required under subdivision (a)(1)(A)(i) of this section shall include
+without limitation:
+(a) Medical claims on a paid basis by month;
+(b) Pharmacy claims on a paid basis by month;
+(c) Premiums paid by month; and
+(d) Total number of enrolled members,
+including dependents by month; and
+(B)(i) A high-cost claimant report that is applicable to
+an enrolled member with claims exceeding ten thousand dollars ($10,000).
+(ii) A high-cost claimant report required under
+*.CJW038*
+CJW038 - 04-23-2026 10:40:27 Page 1 of 2
+
+subdivision (a)(1)(B)(i) of this section shall include for each enrolled
+member:
+(a) Current coverage status, either active or
+terminated;
+(b) Total medical claims on a paid basis by
+month; and
+(c) Total pharmacy claims on a paid basis by
+month."
+AND
+Appropriately renumber subsequent SECTIONS of the bill.
+The Amendment was read the first time, rules suspended and read the second time and _______________________
+By: Joint Budget Committee
+By: Representative Perry
+DJC/DJC - 04-23-2026 10:40:28 _________________________
+CJW038 Secretary
+CJW038 - 04-23-2026 10:40:27 Amendment No. 2 to Senate Bill 7 Page 2 of 2

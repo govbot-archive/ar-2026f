@@ -1,0 +1,81 @@
+Title: 
+Official Title: 
+Source: versions - Amendment H1
+Media Type: application/pdf
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+Hall of the House of Representatives
+95th General Assembly - Fiscal Session, 2026
+Amendment Form
+04/16/26 (2.o.)
+______________________________________________________________________
+Subtitle of House Bill 1055
+AN ACT FOR THE DEPARTMENT OF EDUCATION - OFFICE OF EARLY CHILDHOOD
+APPROPRIATION FOR THE 2026-2027 FISCAL YEAR.
+______________________________________________________________________
+Amendment No. 1 to House Bill 1055
+Amend House Bill 1055 as originally introduced:
+Page 1, delete line 32 in its entirety and substitute:
+" (2) EEP02C EDUCATION PROGRAM ADMINISTRATOR 1 GRADE SPC07"
+AND
+Page 1, delete line 34 in its entirety and substitute:
+" (4) FAC01P ACCOUNTANT I 1 GRADE SPC01"
+AND
+Page 2, delete line 1 in its entirety and substitute:
+" (7) PQA02C QUALITY ASSURANCE MANAGER 3 GRADE SGS09"
+AND
+Page 2, delete lines 4 and 5 in their entirety and substitute:
+" (10) PQA01P QUALITY ASSURANCE COORDINATOR 5 GRADE SGS07
+(11) CTR02P TRAINER 1 GRADE SGS07"
+AND
+Page 2, delete line 7 in its entirety and substitute:
+" (13) IIV04P INVESTIGATOR III 5 GRADE SGS06"
+AND
+Page 2, line 8, delete "7" and substitute "4"
+AND
+Page 2, delete line 10 in its entirety and substitute:
+*.KMW081*
+KMW081 - 04-16-2026 10:20:36 Page 1 of 3
+
+" (16) IIV03P INVESTIGATOR II 7 GRADE SGS05"
+AND
+Page 2, delete line 12 in its entirety and substitute:
+" (18) PPE02P PROGRAM ELIGIBILITY SPECIALIST I 2 GRADE SGS05"
+AND
+Page 2, line 13, delete "8" and substitute "5"
+AND
+Page 2, line 14, delete "83" and substitute "79"
+AND
+Page 2, delete lines 16 and 17 in their entirety and substitute:
+" (22) FGM01P GRANTS ANALYST 1 GRADE SGS04
+(23) TIW01P INVENTORY COORDINATOR 1 GRADE SGS04"
+AND
+Page 2, line 21, delete "4" and substitute "3"
+AND
+Page 2, delete line 22 in its entirety and substitute:
+" (28) FFS02P FISCAL SUPPORT COORDINATOR 1 GRADE SGS06"
+AND
+Page 2, line 23, delete "177" and substitute "138"
+AND
+Page 3, line 7, delete "$1,482,755" and substitute "$969,539"
+AND
+Page 3, line 9, delete "668,714" and substitute "460,424"
+AND
+Page 3, line 12, delete "7,585,752" and substitute "7,577,752"
+AND
+Page 3, line 18, delete " $15,365,314" and substitute " $14,635,808"
+AND
+KMW081 - 04-16-2026 10:20:36 Amendment No. 1 to House Bill 1055 Page 2 of 3
+
+Page 3, line 29, delete " $268,667,976" and substitute " $188,667,976"
+AND
+Page 4, delete SECTION 7 in its entirety
+AND
+Appropriately renumber subsequent SECTION numbers of the bill.
+The Amendment was read ________________________________________________________________________________
+By: Joint Budget Committee
+KMW/KMW - 04-16-2026 10:20:36 _________________________
+KMW081 Chief Clerk
+KMW081 - 04-16-2026 10:20:36 Amendment No. 1 to House Bill 1055 Page 3 of 3

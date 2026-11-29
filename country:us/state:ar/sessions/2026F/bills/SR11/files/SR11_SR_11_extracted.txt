@@ -1,0 +1,87 @@
+Title: 
+Official Title: 
+Source: versions - SR 11
+Media Type: application/pdf
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+1 State of Arkansas
+2 95th General Assembly
+3 Fiscal Session, 2026 SR 11
+4
+5 By: Senator B. King
+6
+7
+SENATE RESOLUTION
+8
+9 TO AUTHORIZE THE INTRODUCTION OF A NONAPPROPRIATION
+10 BILL TO REQUIRE A DIGITAL ASSET MINER OR DIGITAL
+11 ASSET MINING BUSINESS TO PROVIDE NOTIFICATION BEFORE
+12 PURCHASING OR LEASING LAND OR A BUILDING OR BEGINNING
+13 CONSTRUCTION OF A DIGITAL ASSET MINING FACILITY.
+14
+15
+Subtitle
+16
+17 TO AUTHORIZE THE INTRODUCTION OF A
+18 NONAPPROPRIATION BILL TO REQUIRE A
+19 DIGITAL ASSET MINING BUSINESS TO PROVIDE
+20 NOTIFICATION BEFORE PURCHASING OR
+21 LEASING LAND OR A BUILDING OR BEGINNING
+22 CONSTRUCTION.
+23
+24
+25 BE IT RESOLVED BY THE SENATE OF THE NINETY-FIFTH GENERAL ASSEMBLY OF THE
+26 STATE OF ARKANSAS:
+27
+28 THAT Senator King is authorized to introduce a bill which as introduced
+29 will read substantially as follows:
+30
+31 "Title
+32 AN ACT TO AMEND THE ARKANSAS DATA CENTERS ACT OF 2023; TO REQUIRE A DIGITAL
+33 ASSET MINER OR DIGITAL ASSET MINING BUSINESS TO PROVIDE NOTIFICATION BEFORE
+34 PURCHASING OR LEASING LAND OR A BUILDING OR BEGINNING CONSTRUCTION OF A
+35 DIGITAL ASSET MINING FACILITY; AND FOR OTHER PURPOSES.
+36
+*MBM261*
+04/06/2026 3:01:45 PM MBM261
+
+SR11
+1 Subtitle
+2 TO AMEND THE ARKANSAS DATA CENTERS ACT OF 2023; AND TO REQUIRE A DIGITAL
+3 ASSET MINER OR DIGITAL ASSET MINING BUSINESS TO PROVIDE NOTIFICATION BEFORE
+4 PURCHASING OR LEASING LAND OR A BUILDING OR BEGINNING CONSTRUCTION.
+5
+6 BE IT ENACTED BY THE GENERAL ASSEMBLY OF THE STATE OF ARKANSAS:
+7
+8 SECTION 1. Arkansas Code Title 14, Chapter 1, Subchapter 6, is amended
+9 to add an additional section to read as follows:
+10 14-1-607. Purchase or lease of land for or construction or operation
+11 of facility for digital asset mining or utilization of blockchain network —
+12 Notification — Definition.
+13 (a) A digital asset miner, digital asset mining business, or business
+14 utilizing a blockchain network that is seeking to purchase or lease land or a
+15 building or construction for the operation of digital asset mining or the
+16 utilization of a blockchain network shall file a written notification with
+17 the Arkansas Public Service Commission and the local government of the area
+18 where the purchasing, leasing, or construction is anticipated to occur no
+19 fewer than six (6) months before:
+20 (1) The purchasing or leasing occurs, if no purchasing or
+21 leasing has occurred before the effective date of this act; or
+22 (2) Construction starts, if a purchase has been made or leasing
+23 has occurred before the effective date of this act.
+24 (b) As used in this section, "construction" includes any sitework to
+25 clear or prepare land for building."
+26
+27
+28
+29
+30
+31
+32
+33
+34
+35
+36
+2 04/06/2026 3:01:45 PM MBM261

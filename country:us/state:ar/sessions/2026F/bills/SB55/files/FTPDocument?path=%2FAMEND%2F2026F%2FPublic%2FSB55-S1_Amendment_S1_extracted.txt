@@ -1,0 +1,30 @@
+Title: 
+Official Title: 
+Source: versions - Amendment S1
+Media Type: application/pdf
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+ARKANSAS SENATE
+95th General Assembly - Fiscal Session, 2026
+Amendment Form
+JBC 04/16/26 (2a)
+______________________________________________________________________
+Subtitle of Senate Bill 55
+AN ACT FOR THE ARKANSAS SUPREME COURT APPROPRIATION FOR THE 2026-2027
+FISCAL YEAR.
+______________________________________________________________________
+Amendment No. 1 to Senate Bill 55
+Amend Senate Bill 55 as originally introduced:
+Page 2, line 21, delete " 1" and insert " 1"
+AND
+Page 2, immediately following line 21 insert the following:
+"(28) Q371C SUPREME COURT POLICE CHIEF 1 GRADE LES05"
+AND
+Page 2, line 22, delete "51" and insert "52".
+*.JAR135*
+The Amendment was read the first time, rules suspended and read the second time and _______________________
+By: Joint Budget Committee
+JAR/JAR - 04-16-2026 10:21:06 _________________________
+JAR135 Secretary

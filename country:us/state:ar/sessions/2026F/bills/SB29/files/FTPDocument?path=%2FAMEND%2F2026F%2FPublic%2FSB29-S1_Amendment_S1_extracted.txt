@@ -1,0 +1,37 @@
+Title: 
+Official Title: 
+Source: versions - Amendment S1
+Media Type: application/pdf
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+ARKANSAS SENATE
+95th General Assembly - Fiscal Session, 2026
+Amendment Form
+JBC 04/22/26 (1b)
+______________________________________________________________________
+Subtitle of Senate Bill 29
+AN ACT FOR THE OFFICE OF THE LIEUTENANT GOVERNOR APPROPRIATION FOR
+THE 2026-2027 FISCAL YEAR.
+______________________________________________________________________
+Amendment No. 1 to Senate Bill 29
+Amend Senate Bill 29 as originally introduced:
+Page 1, line 31, delete "$104,500" and replace with "$129,000"
+AND
+Page 1, line 32, delete "$77,000" and replace with "$102,000"
+AND
+Page 1, line 33, delete "$75,000" and replace with "$82,500"
+AND
+Page 1, line 34, delete "$44,000" and replace with "$64,800"
+AND
+Page 2, line 9, delete "$379,600" and replace with "$460,800"
+AND
+Page 2, line 10, delete "129,773" and replace with "148,449"
+AND
+Page 2, line 17, delete " $572,911" and replace with " $672,787".
+*.JAR134*
+The Amendment was read the first time, rules suspended and read the second time and _______________________
+By: Joint Budget Committee
+JAR/JAR - 04-22-2026 11:38:04 _________________________
+JAR134 Secretary

@@ -1,0 +1,61 @@
+Title: 
+Official Title: 
+Source: versions - Amendment S1
+Media Type: application/pdf
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+ARKANSAS SENATE
+95th General Assembly - Fiscal Session, 2026
+Amendment Form
+JBC 04/14/26 (34)
+______________________________________________________________________
+Subtitle of Senate Bill 19
+AN ACT FOR THE DEPARTMENT OF INSPECTOR GENERAL APPROPRIATION FOR THE
+2026-2027 FISCAL YEAR.
+______________________________________________________________________
+Amendment No. 1 to Senate Bill 19
+Amend Senate Bill 19 as originally introduced:
+On page 2, delete lines 22 and 23 in their entirety and substitute the
+following:
+" (E) DATA PROC. 0
+(04) PROGRAM INTEGRITY 5,000,000
+TOTAL AMOUNT APPROPRIATED $6,353,103"
+AND
+On page 3, line 13, delete "two" and substitute "one"
+AND
+On page 3, line 14, delete "(2)" and substitute "(1)"
+AND
+On page 10, immediately following SECTION 20, insert the following SECTION:
+" SECTION 21. EXTRA HELP - OFFICE OF THE JUVENILE OMBUDSMAN. There is
+hereby authorized, for the Department of Inspector General - Office of the
+Juvenile Ombudsman for the 2026-2027 fiscal year, the following maximum
+*.LCW096*
+LCW096 - 04-14-2026 12:44:00 Page 1 of 2
+
+number of part-time or temporary employees, to be known as "Extra Help",
+payable from funds appropriated herein for such purposes: one (1) temporary
+or part-time employees, when needed, at rates of pay not to exceed those
+provided in the Uniform Classification and Compensation Act, or its
+successor, or this act for the appropriate classification."
+AND
+On page 11, delete lines 3 through 5 in their entirety and substitute the
+following:
+"(01) REGULAR SALARIES $121,531
+(02) EXTRA HELP 4,800
+(03) PERSONAL SERVICES MATCHING 43,756
+(04) MAINT. & GEN. OPERATION
+(A) OPER. EXPENSE 25,943
+(B) CONF. & TRAVEL 4,000
+(C) PROF. FEES 0
+(D) CAP. OUTLAY 0
+(E) DATA PROC. 0
+TOTAL AMOUNT APPROPRIATED $200,030"
+AND
+Appropriately renumber the SECTION numbers of the bill.
+The Amendment was read the first time, rules suspended and read the second time and _______________________
+By: Joint Budget Committee
+LCW/LCW - 04-14-2026 12:44:00 _________________________
+LCW096 Secretary
+LCW096 - 04-14-2026 12:44:00 Amendment No. 1 to Senate Bill 19 Page 2 of 2

@@ -1,0 +1,27 @@
+Title: 
+Official Title: 
+Source: versions - Amendment H1
+Media Type: application/pdf
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+Hall of the House of Representatives
+95th General Assembly - Fiscal Session, 2026
+Amendment Form
+JBC 4/14/2026 (6)
+______________________________________________________________________
+Subtitle of House Bill 1065
+AN ACT FOR THE NORTHWEST ARKANSAS COMMUNITY COLLEGE APPROPRIATION
+FOR THE 2026-2027 FISCAL YEAR.
+______________________________________________________________________
+Amendment No. 1 to House Bill 1065
+Amend House Bill 1065 as originally introduced:
+Page 8, line 35, delete "1,140,911" and substitute "14,000,000"
+AND
+Page 9, line 2, delete " $83,698,022" and substitute " $96,557,111".
+*.HAR142*
+The Amendment was read ________________________________________________________________________________
+By: Joint Budget Committee
+HAR/HAR - 04-14-2026 12:55:47 _________________________
+HAR142 Chief Clerk
