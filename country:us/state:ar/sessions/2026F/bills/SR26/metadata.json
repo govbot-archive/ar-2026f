@@ -1,0 +1,108 @@
+{
+  "legislative_session": "2026F",
+  "identifier": "SR 26",
+  "title": "TO CONGRATULATE MR. JUSTIN TATE ON HIS ACCOMPLISHMENTS.",
+  "from_organization": "~{\"classification\": \"upper\"}",
+  "classification": [
+    "resolution"
+  ],
+  "subject": [],
+  "abstracts": [],
+  "other_titles": [],
+  "other_identifiers": [
+    {
+      "identifier": "ocd-bill-ar-2026f-sr26"
+    }
+  ],
+  "actions": [
+    {
+      "description": "Filed",
+      "date": "2026-04-15T18:28:32+00:00",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "introduction"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:36:53Z"
+      }
+    },
+    {
+      "description": "Read the first time, rules suspended, read the second time and placed on the calendar.",
+      "date": "2026-04-15T19:07:41+00:00",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "reading-1",
+        "reading-2"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:36:53Z"
+      }
+    },
+    {
+      "description": "Read the third time and adopted.",
+      "date": "2026-04-23T16:45:58+00:00",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "reading-3"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:36:53Z"
+      }
+    },
+    {
+      "description": "Sine Die adjournment",
+      "date": "2026-04-29T21:45:36+00:00",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:36:53Z"
+      }
+    }
+  ],
+  "sponsorships": [
+    {
+      "name": "J. Petty",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"chamber\": \"upper\", \"name\": \"J. Petty\"}",
+      "organization_id": null
+    }
+  ],
+  "related_bills": [],
+  "versions": [
+    {
+      "note": "SR 26",
+      "links": [
+        {
+          "url": "https://www.arkleg.state.ar.us/assembly/2025/2026F/Bills/SR26.pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    }
+  ],
+  "documents": [],
+  "citations": [],
+  "sources": [
+    {
+      "url": "https://www.arkleg.state.ar.us/Bills/Detail?id=SR26&ddBienniumSession=2025%2F2026F",
+      "note": ""
+    }
+  ],
+  "extras": {},
+  "jurisdiction": {
+    "id": "ocd-jurisdiction/country:us/state:ar/government",
+    "name": "Arkansas",
+    "classification": "state",
+    "division_id": "ocd-division/country:us/state:ar"
+  },
+  "_processing": {
+    "logs_latest_update": "2026-11-29T16:36:53Z"
+  }
+}

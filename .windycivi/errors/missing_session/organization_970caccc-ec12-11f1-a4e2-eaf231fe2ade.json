@@ -1,0 +1,14 @@
+{
+  "name": "Senate",
+  "classification": "upper",
+  "parent_id": "970c9444-ec12-11f1-a4e2-eaf231fe2ade",
+  "links": [],
+  "sources": [],
+  "extras": {},
+  "jurisdiction": {
+    "id": "ocd-jurisdiction/country:us/state:ar/government",
+    "name": "Arkansas",
+    "classification": "state",
+    "division_id": "ocd-division/country:us/state:ar"
+  }
+}
